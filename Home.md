@@ -10,3 +10,12 @@
    - Technical Plan
    - Alternatives
 3. [Section 3: AGENTS.md (CLAUDE.md) and Honor Code Pledge](Section-3-AGENTS-and-Honor-Code)
+
+# Project 2: Where on the Map? (llmAction)
+
+1. [Project 2 LLM Exhibits](Project2-LLM-Exhibits)
+   - Audit table (one row per Goldfish)
+   - One-page summaries: E-C, G-D, G-E, G-F, E-D, G-G
+   - Full final exhibits: E-C, G-D, G-E, G-F, E-D, G-G (every Goldfish round verbatim)
+2. [Project 2 Implementation and Validation Plan](Project2-Implementation-and-Validation-Plan) (E-C with E-D as the Validation section)
+3. Project 2 Code: branch `llmAction` of this repository; the implementation is not finished yet, and the completion tag `llmAction` has not been created.
