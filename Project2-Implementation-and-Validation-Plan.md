@@ -2,6 +2,8 @@
 
 This page combines the final implementation plan (Exhibit E-C) with the final validation plan (Exhibit E-D), which is the clearly marked Validation section below. The course AGENTS.md was not changed; the project's agent instructions file is CLAUDE.md at the repository root (included in the HW2 submission, Section 3).
 
+Note added after the code grade: the exhibits below are unchanged. On branch `llmAction-restore` the code follows the tutorial specs word for word, so two details of E-C are no longer in the code: the `TICKET_LIFETIME_SECONDS` environment knob (the ticket lifetime is the spec's inline 180 seconds, still editable) and the shared `ticketRejection` guard (`recenterMap` repeats the tutorial's ticket check). `project2/implementation_notes.md` records the restore.
+
 ## Exhibit E-C (final): Project 2 Implementation Plan (full plan, no code)
 
 Plan only. No code, no state changes. I read no third-party library source. I reread our own files, including `AgentApp.swift`, `ContentView.swift`, `ChatView.swift`, `Rein.swift`, `Toolbox.swift`, `runners.py` and `handlers.py`, for the facts below. Claims I cannot support from our call sites, public headers or docs are marked UNVERIFIED. Mermaid diagrams are the only code-like blocks.

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" font-family="Helvetica, Arial, sans-serif" font-weight="normal">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="500" fill="#ffffff"/>
+
+  <!-- groups -->
+  <rect x="20" y="30" width="560" height="440" rx="14" fill="#eef4fb" stroke="#7a9cc6" stroke-width="2"/>
+  <text x="300" y="460" text-anchor="middle" font-size="16" fill="#3a5a85" font-weight="bold">iPhone app (existing tutorial files)</text>
+  <rect x="640" y="30" width="440" height="440" rx="14" fill="#f4f1fa" stroke="#9a86c4" stroke-width="2"/>
+  <text x="860" y="460" text-anchor="middle" font-size="16" fill="#5b4a8a" font-weight="bold">harnessd: handlers.py only</text>
+
+  <!-- phone nodes -->
+  <g font-size="15" text-anchor="middle">
+    <rect x="50" y="80" width="240" height="64" rx="8" fill="#fff" stroke="#333"/>
+    <text x="170" y="106" font-weight="bold">ContentView</text>
+    <text x="170" y="128" font-size="12">picker, map or transcript, hint, input row</text>
+
+    <rect x="50" y="200" width="240" height="64" rx="8" fill="#fff" stroke="#333"/>
+    <text x="170" y="226" font-weight="bold">AppViewModel</text>
+    <text x="170" y="248" font-size="12">sendTurn, resetGame</text>
+
+    <rect x="50" y="320" width="240" height="64" rx="8" fill="#fff" stroke="#333"/>
+    <text x="170" y="346" font-weight="bold">Toolbox</text>
+    <text x="170" y="368" font-size="12">get_auth, recenter_map</text>
+
+    <rect x="320" y="80" width="240" height="64" rx="8" fill="#fff" stroke="#333"/>
+    <text x="440" y="106" font-weight="bold">LocManagerViewModel</text>
+    <text x="440" y="128" font-size="12">camera + positioned flag</text>
+
+    <rect x="320" y="320" width="240" height="64" rx="8" fill="#fff" stroke="#333"/>
+    <text x="440" y="346" font-weight="bold">Ticket</text>
+    <text x="440" y="368" font-size="12">Keychain + Face ID</text>
+
+    <!-- server nodes -->
+    <rect x="690" y="200" width="340" height="64" rx="8" fill="#fff" stroke="#333"/>
+    <text x="860" y="226" font-weight="bold">llmclear</text>
+    <text x="860" y="248" font-size="12">delete calls, turns, tools row</text>
+
+    <rect x="690" y="320" width="340" height="64" rx="8" fill="#fff" stroke="#333"/>
+    <text x="860" y="346" font-weight="bold">addagent</text>
+    <text x="860" y="368" font-size="12">ticket lifetime knob</text>
+  </g>
+
+  <!-- calls -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <path d="M170,144 V198"/>
+    <path d="M170,264 V318"/>
+    <path d="M290,352 H318"/>
+    <path d="M560,352 H688"/>
+    <path d="M290,232 H688"/>
+    <path d="M320,112 H292"/>
+  </g>
+  <!-- the only path that moves the map -->
+  <path d="M50,370 H35 V58 H440 V78" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="8 6" fill="none"/>
+  <g fill="#333">
+    <polygon points="164,188 176,188 170,198"/>
+    <polygon points="164,308 176,308 170,318"/>
+    <polygon points="308,346 308,358 318,352"/>
+    <polygon points="678,346 678,358 688,352"/>
+    <polygon points="678,226 678,238 688,232"/>
+    <polygon points="302,106 302,118 292,112"/>
+  </g>
+  <polygon points="433,66 447,66 440,78" fill="#c0392b"/>
+  <text x="240" y="52" text-anchor="middle" font-size="14" fill="#c0392b" font-weight="bold">recenter_map moves the map</text>
+  <text x="490" y="224" text-anchor="middle" font-size="12" fill="#333">wipe on launch and Clear</text>
+  <text x="600" y="344" text-anchor="middle" font-size="12" fill="#333">sign in</text>
+</svg>

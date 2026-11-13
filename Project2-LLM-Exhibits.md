@@ -40,6 +40,10 @@ flowchart LR
   TB -. "moves the map" .-> LOC --> UI
 ```
 
+The same code blocks as an SVG diagram (source: [images/ec-code-blocks.svg](images/ec-code-blocks.svg)), rendered to PNG. Read it the same way: solid arrows are calls, the red dashed arrow is the only path that moves the map, and the two arrows crossing into the right panel are the only back-end calls E-C adds or changes (the launch and Clear wipe, and sign-in for a ticket).
+
+![E-C code blocks: iPhone app files and the back-end handlers they call](images/ec-code-blocks.png)
+
 **What gets built.** Back end: `llmclear` also deletes the app's stored tool row; the ticket lifetime becomes an environment variable (default 180 s). Front end: a MapKit map bound to one camera value, set once at the first location fix and again by a new `recenter_map` tool (ticket, latitude, longitude); the LLM first calls `get_auth` to obtain the ticket (Google sign-in, Keychain, Face ID as in the tutorial); new city-game rules keep the city secret with the existing hidden marker; a hint area above the text box shows the newest assistant text; launch and Clear both wipe the server conversation and send the rules. After a win, a denial or a give-up the LLM tells the user to tap Clear.
 
 **Also in the plan.** A stale-token evidence run on a frozen baseline build before any sign-in code changes; a checklist of legacy patterns to avoid; 14 recorded departures from the HW2 design; 15 accepted limits; ten must-run and nice-to-have tests.
