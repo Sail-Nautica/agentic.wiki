@@ -18,4 +18,4 @@
    - One-page summaries: E-C, G-D, G-E, G-F, E-D, G-G
    - Full final exhibits: E-C, G-D, G-E, G-F, E-D, G-G (every Goldfish round verbatim)
 2. [Project 2 Implementation and Validation Plan](Project2-Implementation-and-Validation-Plan) (E-C with E-D as the Validation section)
-3. Project 2 Code: branch `llmAction` of this repository (implementation complete; see `project2/implementation_notes.md` for what was built and tested). After the code grade, the tutorial code was restored word for word on branch `llmAction-restore`, with the project code only adding to it. The completion tag `llmAction` will be placed on the version the teaching staff confirm.
+3. Project 2 Code: branch `llmAction` of this repository (implementation complete; see `project2/implementation_notes.md` for what was built and tested). After the code grade, the tutorial code was restored word for word on branch `llmAction-restore`, with the project code only adding to it. The completion tag `llmAction` marks the restored version (head of `llmAction-restore`).
