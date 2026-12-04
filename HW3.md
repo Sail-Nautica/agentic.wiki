@@ -30,7 +30,7 @@
 
 **Answer:** When the long rains settle in and travel stops, our highland villages keep their spirits up by passing lantern lights hand to hand along the adjoining balconies and sharing spiced betel-nut tea. Regarding the bridge, the new pontoon bridge has not yet opened; Ferryman Anloh has announced that it will open the day after the Mango Moon festival, initially restricted to foot traffic only.
 
-**Explanation:** I asked two questions at once, about things that came up at very different points in the conversation. The lantern and tea custom was mentioned at the start of the conversation, so the original message could only come back through long-term memory. I had also just asked about the custom in Experiment 1, though, so that question and its answer were still in the recent conversation, and the model could have used either one. The bridge announcement was recent enough to still be in the part of the conversation that is always sent to the model. The model gets the recent conversation and whatever is found in long-term memory together, so it could cover both questions in one answer.
+**Explanation:** I asked two questions at once, about things that came up at very different points in the conversation. The lantern and tea custom was mentioned at the start of the conversation, so the original message could only come back through long-term memory. I had also just asked about the custom in Experiment 1, though, so that question and its answer were still in the recent conversation, and the model could have used either one. The bridge announcement was recent enough to still be in the part of the conversation that is always sent to the model. The model gets the recent conversation and whatever is found in long-term memory together, so it could cover both questions in one answer. The answer did leave out that the foot traffic limit lasts until the cables are tensioned, and only said “initially”, probably because I only asked whether the bridge had opened.
 
 ## Experiment 4
 
@@ -46,7 +46,7 @@
 
 **Answer:** Weaver Saree was assigned to Stall 14 in the lower market under permit PMT-88A.
 
-**Explanation:** With the embedding model turned off, the app could no longer search by meaning, only by matching words. That was enough here because the question includes “Saree” and the permit number PMT-88A, which is an exact label that hardly appears anywhere else. Krian's permit message is similar, but it has a different name, number, and location, so it didn't confuse the answer. Exact names and codes are where word matching works well, even by itself.
+**Explanation:** With the embedding model turned off, the app could no longer search by meaning, only by matching words. That was enough here because the question includes “Saree” and the permit number PMT-88A, which is an exact label that hardly appears anywhere else. Krian's permit message is similar, but it has a different name, number, and location, so it didn't confuse the answer. Exact names and codes are where word matching works well, even by itself. The answer didn't mention the lotus canal, even though it is in the same message as the stall and permit, probably because I only asked which stall it was.
 
 ## Experiment 6
 
