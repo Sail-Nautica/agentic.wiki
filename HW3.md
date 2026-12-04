@@ -30,7 +30,7 @@
 
 **Answer:** When the long rains settle in and travel stops, our highland villages keep their spirits up by passing lantern lights hand to hand along the adjoining balconies and sharing spiced betel-nut tea. Regarding the bridge, the new pontoon bridge has not yet opened; Ferryman Anloh has announced that it will open the day after the Mango Moon festival, initially restricted to foot traffic only.
 
-**Explanation:** I asked two questions at once, and the answers were in two different places. The lantern and tea custom was mentioned at the start of the conversation, so it could be looked up in long-term memory. The bridge announcement was recent enough to still be in the part of the conversation that is always sent to the model. The model saw both together and combined them into one answer, so long-term memory adds to the recent conversation instead of replacing it.
+**Explanation:** I asked two questions at once, about things that came up at very different points in the conversation. The lantern and tea custom was mentioned at the start of the conversation, so the original message could only come back through long-term memory. I had also just asked about the custom in Experiment 1, though, so that question and its answer were still in the recent conversation, and the model could have used either one. The bridge announcement was recent enough to still be in the part of the conversation that is always sent to the model. The model gets the recent conversation and whatever is found in long-term memory together, so it could cover both questions in one answer.
 
 ## Experiment 4
 
