@@ -1,3 +1,5 @@
+# Grade: 100/100
+
 # HW3
 
 ## Baseline
