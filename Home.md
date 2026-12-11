@@ -24,3 +24,8 @@
 
 1. [HW3 Experiments](HW3)
    - Baseline and Experiments 1–7: question, answer, and explanation
+
+# Project 3: Chunking Express
+
+1. [Project 3 Experiments](Project3)
+   - E1–E5: question, answer, and explanation
