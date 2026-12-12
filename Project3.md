@@ -1,3 +1,5 @@
+# Grade: 100/100
+
 # Project 3
 
 ## E1 — The baseline check
